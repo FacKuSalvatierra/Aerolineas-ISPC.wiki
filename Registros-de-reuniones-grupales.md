@@ -1,17 +1,27 @@
-Reuniones registradas.
+# Reuniones registradas.
 
-14/10/2022.
+***
+
+# 14/10/2022.
 Link: https://www.youtube.com/watch?v=IQPXFXJAmO4
 
+***
 
-15/10/2022.
+
+# 15/10/2022.
 Link: https://www.youtube.com/watch?v=pYU1rFTgb6o
 
-17/10/2022.
+***
+
+# 17/10/2022.
 Link: https://www.youtube.com/watch?v=fPvzu_CfO6Y
 
-18/10/2022
+***
+
+# 18/10/2022
 link: https://youtu.be/HZNMiHzwJ58
+
+
 
 Se realizo en la reunión:
 
@@ -22,4 +32,6 @@ Se realizo en la reunión:
 * Se hablo de agregar la barra de navegación a las demás paginas "Sobre nosotros", "Contacto", etc.
 * También se hicieron correcciones al UML.
 * Se arreglo el formato de la página HTML principal.
+
+***
 
