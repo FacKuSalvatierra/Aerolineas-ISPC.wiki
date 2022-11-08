@@ -16,6 +16,7 @@ Link: https://www.youtube.com/watch?v=pYU1rFTgb6o
 # 17/10/2022.
 Link: https://www.youtube.com/watch?v=fPvzu_CfO6Y
 
+
 ***
 
 # 18/10/2022
@@ -35,3 +36,25 @@ Se realizo en la reunión:
 
 ***
 
+## 27/10/2022
+link: https://www.youtube.com/watch?v=Ogqm9Y9QRq8
+
+Se realizo en la reunión: 
+
+* Corrección de errores en el código.
+* Asignación de tareas.
+* Revisión de la devolución del profesor en el foro.
+
+
+***
+
+# 04/10/2022
+link: https://www.youtube.com/watch?v=-tDo1y4xGKw
+
+Se realizo en la reunión:
+
+* Se designo más tareas.
+* Se busco hosting para sitio WordPress.
+* Se hablo del CRUD.
+* Se evaluó la devolución del sprint 1 que realizo el profesor en el foro.
+* Se hizo un rediseño de la página web.
