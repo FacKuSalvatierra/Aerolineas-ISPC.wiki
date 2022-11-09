@@ -48,7 +48,7 @@ Se realizo en la reunión:
 
 ***
 
-# 04/10/2022
+# 04/11/2022
 link: https://www.youtube.com/watch?v=-tDo1y4xGKw
 
 Se realizo en la reunión:
@@ -58,3 +58,15 @@ Se realizo en la reunión:
 * Se hablo del CRUD.
 * Se evaluó la devolución del sprint 1 que realizo el profesor en el foro.
 * Se hizo un rediseño de la página web.
+
+***
+# 8/11/2022
+link: https://studio.youtube.com/video/JpX-fDG4EdU/edit
+
+Se realizo en la reunión:
+
+*  Se encontró un Hosting para el sitio WordPress.
+* Se mostro el CRUD realizado.
+* Se designo tareas.
+* Se propuso crear un HTML de Carrito y perfil de usuario.
+* Se encontraron errores en la pagina Sobre Nosotros.
